@@ -7,3 +7,5 @@ def test_multiply():
 	assert multiply(5,5) == 25
 def test_subtract():
 	assert subtract(2,8) == -6
+def test_circleArea():
+        assert CircleArea(-4) == "Error"
