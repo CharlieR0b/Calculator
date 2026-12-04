@@ -1,9 +1,10 @@
 name: Calculator CI
 
 on:
-  _______________
-    branches:_______________
-  _______________
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 
 permissions:
   contents: read
@@ -13,7 +14,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out the code
-        uses: _______________
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install the test toolsname: Calculator CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
@@ -21,4 +43,103 @@ jobs:
       - name: Install the test tools
         run: python -m pip install -r requirements-dev.txt
       - name: Run the tests
-        run: _______________
+        run: pytest -vname: Calculator CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install the test tools
+        run: python -m pip install -r requirements-dev.txt
+      - name: Run the tests
+        run: pytest -vname: Calculator CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install the test tools
+        run: python -m pip install -r requirements-dev.txt
+      - name: Run the tests
+        run: pytest -vname: Calculator CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install the test tools
+        run: python -m pip install -r requirements-dev.txt
+      - name: Run the tests
+        run: pytest -vname: Calculator CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install the test tools
+        run: python -m pip install -r requirements-dev.txt
+      - name: Run the tests
+        run: pytest -v
+        run: python -m pip install -r requirements-dev.txt
+      - name: Run the tests
+        run: pytest -v
