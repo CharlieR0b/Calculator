@@ -16,10 +16,10 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
-- Starting commit: [hash before coursework changes]
-- Reused lab files, tests and examples: [identify and acknowledge]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
-- Self-review: [what you checked in the diff and the outcome]
+- Starting commit: [hash before coursework changes] - d4fc69015a1c37666bbe86aa9875eecf548534d3
+- Reused lab files, tests and examples: [identify and acknowledge] test_calculator , CI yml
+- Feature branch and PR: [name, URL and saved PR file in evidence/] ??????
+- Self-review: [what you checked in the diff and the outcome]  ????
 
 ## 2. Test failure, diagnosis and fix
 
@@ -28,7 +28,7 @@ missing feature is acceptable; retain the test in the final suite.
 
 - Requirement and retained test: [R number, test file/function]
 - Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
+- Before/fix commits: [hashes] 
 - Failing/passing local runs: [commands, outcomes and saved log paths]
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
 - CI diagnosis: [event, runner, job, failed step and useful log message]
